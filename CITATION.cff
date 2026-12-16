@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use TJ-TAS in your research, please cite this software."
+title: "TJ-TAS: Tongji Tunnel Analytical Solver"
+type: software
+
+authors:
+  - family-names: Liu
+    given-names: Qian
+    affiliation: Tongji University
+
+  - family-names: Wang
+    given-names: Hua-Ning
+    affiliation: Tongji University
+
+abstract: >
+  TJ-TAS (Tongji Tunnel Analytical Solver) is an
+  open-source research software package developed
+  at Tongji University for analytical modelling of
+  tunnel mechanical responses. The current version
+  implements an analytical viscoelastic-plastic
+  solution for circular tunnels under non-hydrostatic
+  in situ stresses, integrating forward analysis,
+  full-field visualization and inverse identification
+  of rock viscosities from monitoring data.
+
+repository-code: "https://github.com/QQYY7720/TJ-TAS"
+url: "https://github.com/QQYY7720/TJ-TAS"
+license: MIT
+
+keywords:
+  - Circular tunnel
+  - Non-hydrostatic in situ stresses
+  - Viscoelastic-plastic rock
+  - Analytical solution
+  - Viscosity identification
